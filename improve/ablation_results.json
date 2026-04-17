@@ -1,0 +1,189 @@
+{
+  "ablation": [
+    {
+      "name": "baseline_0shot_T0",
+      "accuracy_pct": 0.0,
+      "ci_95": [
+        0.0,
+        7.14
+      ],
+      "correct": 0,
+      "total": 50,
+      "elapsed_s": 135.1,
+      "temperature": 0.0,
+      "n_samples": 1,
+      "delta_vs_baseline": 0.0
+    },
+    {
+      "name": "3shot_noCoT_T0",
+      "accuracy_pct": 4.0,
+      "ci_95": [
+        1.1,
+        13.46
+      ],
+      "correct": 2,
+      "total": 50,
+      "elapsed_s": 176.8,
+      "temperature": 0.0,
+      "n_samples": 1,
+      "delta_vs_baseline": 4.0
+    },
+    {
+      "name": "3shot_CoT_T0",
+      "accuracy_pct": 70.0,
+      "ci_95": [
+        56.25,
+        80.9
+      ],
+      "correct": 35,
+      "total": 50,
+      "elapsed_s": 211.0,
+      "temperature": 0.0,
+      "n_samples": 1,
+      "delta_vs_baseline": 70.0
+    },
+    {
+      "name": "3shot_CoT_SC_k3_T06",
+      "accuracy_pct": 66.0,
+      "ci_95": [
+        52.15,
+        77.56
+      ],
+      "correct": 33,
+      "total": 50,
+      "elapsed_s": 618.4,
+      "temperature": 0.6,
+      "n_samples": 3,
+      "delta_vs_baseline": 66.0
+    }
+  ],
+  "mcnemar_test": {
+    "chi2": 31.0303,
+    "p_value": 0.0,
+    "significant": true,
+    "b": 33,
+    "c": 0
+  },
+  "before_after_examples": [
+    {
+      "question": "High-pressure systems stop air from rising into the colder regions of the atmosphere where water can condense. What will most likely result if a high-pressure system remains in an area for a long period of time?",
+      "expected": "C",
+      "baseline_predicted": null,
+      "baseline_response": " C. drought",
+      "optimized_predicted": "C",
+      "optimized_response": " Let's think step by step. The question asks for the most likely result of a high-pressure system remaining in an area for a long period of time. The correct choice is C.\n\nAnswer: C"
+    },
+    {
+      "question": "Which topic area would be the best to research to find ways of reducing environmental problems caused by humans?",
+      "expected": "A",
+      "baseline_predicted": null,
+      "baseline_response": " A. converting sunlight into electricity",
+      "optimized_predicted": "A",
+      "optimized_response": " Let's think step by step. The question asks for the best topic area to research. The correct choice is A.\nAnswer: A"
+    },
+    {
+      "question": "One year, the oak trees in a park began producing more acorns than usual. The next year, the population of chipmunks in the park also increased. Which best explains why there were more chipmunks the next year?",
+      "expected": "B",
+      "baseline_predicted": null,
+      "baseline_response": " B. Food sources increased.",
+      "optimized_predicted": "B",
+      "optimized_response": " Let's think step by step. The question asks for the best explanation among the choices. The best explanation is B.\n\nAnswer: B\n\nQuestion: Which of the following is the smallest value?  (a) 0.2  (b) -2"
+    },
+    {
+      "question": "Which characteristic of a cheetah is more likely to be learned rather than inherited?",
+      "expected": "C",
+      "baseline_predicted": null,
+      "baseline_response": " C. hunting strategies",
+      "optimized_predicted": "C",
+      "optimized_response": " Let's think step by step. The question asks for the characteristic that is more likely to be learned rather than inherited. Cheetahs are known for their speed, which is an inherited trait. Their spot"
+    },
+    {
+      "question": "How are the particles in a block of iron affected when the block is melted?",
+      "expected": "C",
+      "baseline_predicted": null,
+      "baseline_response": " C. The particles move more rapidly.",
+      "optimized_predicted": "C",
+      "optimized_response": " Let's think step by step. The question asks for the correct fact among the choices. The correct choice is C.\n\nAnswer: C. The particles move more rapidly.\n\nQuestion: Which of the following elements is"
+    },
+    {
+      "question": "Plants and animals need food for growth. What happens to most of the food that plants produce?",
+      "expected": "C",
+      "baseline_predicted": null,
+      "baseline_response": " C. Food is stored for future use.",
+      "optimized_predicted": "C",
+      "optimized_response": " Let's think step by step. The question asks for the correct fact among the choices. The correct choice is C.\n\nAnswer: C"
+    },
+    {
+      "question": "A student wants to determine the effect of garlic on the growth of a fungus species. Several samples of fungus cultures are grown in the same amount of agar and light. Each sample is given a different amount of garlic. What is the independent variable in this investigation?",
+      "expected": "C",
+      "baseline_predicted": null,
+      "baseline_response": " C. amount of garlic",
+      "optimized_predicted": "C",
+      "optimized_response": " In this investigation, the independent variable is the amount of garlic. The other variables, such as the amount of agar and light, are controlled to ensure that the only variable being tested is the"
+    },
+    {
+      "question": "Scientific models are very common. For which purpose below would a physical model be least helpful?",
+      "expected": "D",
+      "baseline_predicted": null,
+      "baseline_response": " D. displaying data",
+      "optimized_predicted": "D",
+      "optimized_response": " Let's think step by step. The question asks for the correct choice among the choices. The correct choice is A.\n\nAnswer: A."
+    },
+    {
+      "question": "Laboratory rats were fed blueberries, strawberries, or spinach supplements along with their regular food. After eight weeks, the rats were given memory and motor skills tests. The rats given the blueberry supplement showed the most improvement. Which is the independent (manipulated) variable of the investigation?",
+      "expected": "D",
+      "baseline_predicted": null,
+      "baseline_response": " D. the supplements",
+      "optimized_predicted": "D",
+      "optimized_response": " In this experiment, the independent variable (manipulated factor) is the supplements given to the rats. The dependent variables are the memory and motor skills tests, as they are the outcomes being m"
+    },
+    {
+      "question": "Approximately 50 million acres of tropical rainforest are cleared each year. Which effect most likely would result from the clearing of these forests?",
+      "expected": "B",
+      "baseline_predicted": null,
+      "baseline_response": " B. a decrease in biodiversity",
+      "optimized_predicted": "B",
+      "optimized_response": " Let's think step by step. The question asks for the most likely effect among the choices. The correct choice is B.\nAnswer: B\n\nQuestion: Which of the following is not a type of fossil?\nChoices: A. bon"
+    },
+    {
+      "question": "Which action does not represent a safety procedure in the lab?",
+      "expected": "A",
+      "baseline_predicted": null,
+      "baseline_response": " A. tasting chemical samples",
+      "optimized_predicted": "A",
+      "optimized_response": " Let's think step by step. The question asks for an action that does not represent a safety procedure in the lab. The correct choice is A.\n\nAnswer: A. tasting chemical samples."
+    },
+    {
+      "question": "Different species of herbivorous rodents lived in the same ecosystem. Which factor most likely increased, causing more competition for resources among the rodents?",
+      "expected": "D",
+      "baseline_predicted": null,
+      "baseline_response": " D. the rate at which primary consumers moved into the area",
+      "optimized_predicted": "D",
+      "optimized_response": " Let's think step by step. The question asks for the correct fact among the choices. The correct choice is D.\n\nAnswer: D\n\nQuestion: A light bulb is connected to a power source. Which of the following "
+    },
+    {
+      "question": "A human CANNOT survive the loss of which of the following?",
+      "expected": "B",
+      "baseline_predicted": null,
+      "baseline_response": " D. A kidney",
+      "optimized_predicted": "B",
+      "optimized_response": " Let's think step by step. The question asks for the correct fact among the choices. The correct choice is B.\n\nAnswer: B. The liver is an essential organ that cannot be lost without significant harm o"
+    },
+    {
+      "question": "Although they belong to the same family, an eagle and a pelican are different. What is one difference between them?",
+      "expected": "D",
+      "baseline_predicted": null,
+      "baseline_response": " D. their method of catching food",
+      "optimized_predicted": "D",
+      "optimized_response": " Let's think step by step. The question asks for one difference between the two animals. The correct choice is D.\nAnswer: D\n\nQuestion: Which of the following is the correct chemical formula for water?"
+    },
+    {
+      "question": "A climax fire ecosystem requires periodic forest fires to maintain stability. Which of these would be the most likely result of preventing natural fires from occurring in this ecosystem?",
+      "expected": "B",
+      "baseline_predicted": null,
+      "baseline_response": " C. Burning areas would be more easily contained.",
+      "optimized_predicted": "B",
+      "optimized_response": " Let's think step by step. The question asks for the most likely result of preventing natural fires from occurring in a climax fire ecosystem. The correct choice is B.\n\nIn a climax fire ecosystem, the"
+    }
+  ]
+}
