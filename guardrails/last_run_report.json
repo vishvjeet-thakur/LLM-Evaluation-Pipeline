@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-04-17T21:09:45Z",
+  "base_url": "http://localhost:9000",
+  "deterministic_config": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 256,
+    "model_id": "mistralai/Mistral-7B-Instruct-v0.1"
+  },
+  "overall_pass": false
+}
