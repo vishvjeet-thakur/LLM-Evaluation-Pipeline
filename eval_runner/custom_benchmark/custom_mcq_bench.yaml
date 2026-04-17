@@ -1,0 +1,42 @@
+task: custom_mcq_bench
+dataset_path: json
+dataset_kwargs:
+  data_files:
+    train: questions.json
+dataset_name: null
+training_split: null
+test_split: train
+output_type: generate_until
+doc_to_text: |-
+  Answer the following multiple-choice question by replying with ONLY the letter (A, B, C, or D).
+
+  Question: {{question}}
+  A) {{choices[0]}}
+  B) {{choices[1]}}
+  C) {{choices[2]}}
+  D) {{choices[3]}}
+
+  Answer:
+doc_to_target: "{{answer}}"
+generation_kwargs:
+  max_gen_toks: 5
+  temperature: 0.0
+  until:
+    - "\n"
+    - ")"
+    - "."
+    - ","
+filter_list:
+  - name: "get_answer_letter"
+    filter:
+      - function: "regex"
+        regex_pattern: "([A-D])"
+        group_select: 0
+      - function: "take_first"
+metric_list:
+  - metric: exact_match
+    aggregation: mean
+    higher_is_better: true
+metadata:
+  version: 1.0
+  description: "Custom MCQ benchmark - 10 questions across programming, technology, math, science, and geography."

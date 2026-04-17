@@ -1,0 +1,62 @@
+[
+  {
+    "question": "What is the capital of France?",
+    "choices": ["London", "Berlin", "Paris", "Madrid"],
+    "answer": "C",
+    "category": "geography"
+  },
+  {
+    "question": "Which planet is known as the Red Planet?",
+    "choices": ["Venus", "Mars", "Jupiter", "Saturn"],
+    "answer": "B",
+    "category": "science"
+  },
+  {
+    "question": "What does CPU stand for?",
+    "choices": ["Central Processing Unit", "Computer Personal Unit", "Central Program Utility", "Core Processing Unit"],
+    "answer": "A",
+    "category": "technology"
+  },
+  {
+    "question": "In Python, which keyword is used to define a function?",
+    "choices": ["func", "define", "def", "function"],
+    "answer": "C",
+    "category": "programming"
+  },
+  {
+    "question": "What is the time complexity of binary search?",
+    "choices": ["O(n)", "O(log n)", "O(n^2)", "O(1)"],
+    "answer": "B",
+    "category": "programming"
+  },
+  {
+    "question": "Which data structure uses FIFO ordering?",
+    "choices": ["Stack", "Queue", "Tree", "Graph"],
+    "answer": "B",
+    "category": "programming"
+  },
+  {
+    "question": "What is the derivative of x^2?",
+    "choices": ["x", "2x", "x^2", "2"],
+    "answer": "B",
+    "category": "math"
+  },
+  {
+    "question": "Which HTTP status code indicates 'Not Found'?",
+    "choices": ["200", "301", "404", "500"],
+    "answer": "C",
+    "category": "technology"
+  },
+  {
+    "question": "What does API stand for?",
+    "choices": ["Application Programming Interface", "Advanced Program Integration", "Application Process Interface", "Automated Programming Interface"],
+    "answer": "A",
+    "category": "technology"
+  },
+  {
+    "question": "Which sorting algorithm has the best average-case time complexity?",
+    "choices": ["Bubble Sort", "Selection Sort", "Merge Sort", "Insertion Sort"],
+    "answer": "C",
+    "category": "programming"
+  }
+]
