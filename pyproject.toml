@@ -1,0 +1,20 @@
+[project]
+name = "llm-evaluation-pipeline"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "aiohttp>=3.13.5",
+    "datasets>=3.0.0",
+    "fastapi>=0.136.0",
+    "httpx>=0.28.1",
+    "jupyter>=1.1.1",
+    "lm-eval>=0.4.11",
+    "matplotlib>=3.10.8",
+    "nbformat>=5.10.4",
+    "pandas>=3.0.2",
+    "python-dotenv>=1.0.0",
+    "requests>=2.33.1",
+    "uvicorn>=0.44.0",
+]
